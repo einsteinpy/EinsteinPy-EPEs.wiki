@@ -154,22 +154,21 @@ N/A
 Implementation
 --------------
 
-Creation of EinsteinPy Board. For important decsions regarding the project and 
-to handle the EinsteinPy Coordination Committee. 
+Creation of EinsteinPy Board. For important decisions regarding the project and to handle the EinsteinPy Coordination Committee. 
 
 EinsteinPy Board 
-^^^^^^^^^^^^^^^^
+................
 
 **Lead Developer** : Shreyas Bapat, Ritwik Saha
 
 **Deputy Lead Developer** : Bhavya Bhatt, Priyanshu Khandelwal
 
 
-The coordination committe is responsible for various things that happen inside the project.
+The coordination committee is responsible for various things that happen inside the project.
 Every role has some dedication expected from it. 
 
 Coordination Committee
-^^^^^^^^^^^^^^^^^^^^^^
+......................
 
 **Continuous Integration Maintainer** :  Unfilled 
 
